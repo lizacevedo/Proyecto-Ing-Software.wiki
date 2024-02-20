@@ -1,10 +1,10 @@
-### Modelo conceptual 
+# Modelo conceptual 
 
 * Proyecto de Ing. Software 
 
 ------------------------
 
-### Analisis 
+# Analisis 
 
 * Requerimientos 
 * Casos de uso 
