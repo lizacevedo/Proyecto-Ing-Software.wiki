@@ -1,7 +1,7 @@
 # Modelo conceptual 
 
 ## Enunciado
-**Proyecto de Ing. Software **
+*Proyecto de Ing. Software
 
 ------------------------
 
