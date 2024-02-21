@@ -1,4 +1,4 @@
-# Enunciado del Proyecto 
+# **Enunciado del Proyecto** 
 Se va a generar un campeonato. Para realizar 1 campeonato tiene 2 opciones, cada equipo
 dispone su estadio para jugar o la organización asigna de los 3 estadios que tiene a
 disposición.
