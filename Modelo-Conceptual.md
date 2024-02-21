@@ -16,7 +16,8 @@ Con esta información registrada, cualquier usuario puede ingresar y ver la prog
 de partidos, resultados de los partidos jugados y lista de la tabla de posiciones.
 
 La tabla de posiciones visualiza GF-GC-GD-PJ-PP-PE-PG -Puntos, y debe estar ordenada
-por puntos- Goles a favor y partidos ganados. Esta se ha de actualizar despues de cada
+por puntos- Goles a favor y partidos ganados. Esta se ha de actualizar después de cada
 fecha.
+
 ----------------------------
 # Modelo conceptual 
