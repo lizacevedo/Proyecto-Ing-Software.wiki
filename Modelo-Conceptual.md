@@ -22,5 +22,5 @@ fecha.
 ----------------------------
 # **Modelo conceptual** 
 
-![image](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/159497232/8b012a0a-2afd-4293-8951-7da0b9e3621f)
+![image](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/159497232/36b63f17-d9a5-4b02-9efe-700c657ed7a1)
 
