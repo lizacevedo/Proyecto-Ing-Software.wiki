@@ -1,0 +1,30 @@
+# Requerimientos Funcionales:
+
+* Gestión de Campeonatos:
+
+El sistema debe permitir la creación de nuevos campeonatos.
+Para cada campeonato, se debe especificar si los equipos usarán sus propios estadios o se asignarán estadios de la organización.\
+
+* Registro de Equipos:
+
+Los equipos deben poder registrarse para participar en un campeonato.
+Se deben recopilar los datos del equipo, incluyendo nombre, uniforme, técnico, dirección y estadio en el que jugará.
+
+* Sorteo de Fechas:
+
+El sistema debe ser capaz de realizar un sorteo de las fechas para todos contra todos cuando el número de equipos es par.
+
+* Registro de Partidos:
+
+El administrador debe poder registrar partido por partido, incluyendo detalles como equipos participantes, fecha, resultado, goles, jugadores que anotaron, y si los goles son autogoles.
+
+* Visualización de Información:
+
+Cualquier usuario debe poder ver la programación de partidos.
+Cualquier usuario debe poder ver los resultados de los partidos jugados.
+Cualquier usuario debe poder consultar la tabla de posiciones actualizada después de cada fecha.
+
+* Cálculo y Actualización de la Tabla de Posiciones:
+
+La tabla de posiciones debe calcular y mostrar la cantidad de goles a favor (GF), goles en contra (GC), diferencia de goles (GD), partidos jugados (PJ), partidos ganados (PG), partidos empatados (PE), partidos perdidos (PP) y puntos.
+La tabla de posiciones debe estar ordenada por puntos, goles a favor y partidos ganados.
