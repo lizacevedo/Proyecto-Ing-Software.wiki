@@ -4,7 +4,7 @@
 
 * [Modelo conceptual](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Modelo-Conceptual)
 
-* [Requerimientos]
+* [Requerimientos]https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Requerimientos
 
 
 
