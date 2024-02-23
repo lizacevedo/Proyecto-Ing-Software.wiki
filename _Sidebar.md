@@ -1,4 +1,4 @@
-# Modelo Conceptual
+## Modelo Conceptual
 
 * [Enunciado](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Enunciado#enunciado-del-proyecto)
 
