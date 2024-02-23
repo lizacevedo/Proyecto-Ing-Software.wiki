@@ -1,1 +1,1 @@
-[Modelo Conceptual]
+modelo conceptual
