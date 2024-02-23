@@ -1,3 +1,3 @@
-[Enunciado](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Enunciado#enunciado-del-proyecto)
+* [Enunciado](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Enunciado#enunciado-del-proyecto)
 
-[Modelo conceptual](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Modelo-Conceptual)
+* [Modelo conceptual](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Modelo-Conceptual)
