@@ -1,3 +1,8 @@
+## Crear campeonatos
+
+### Actor Principal: Administrador del sistema.
+Descripción: Este caso de uso permite a un usuario crear un nuevo campeonato en el sistema.
+
 ## Registrar Equipo:
 
 ### Actor Principal: Administrador del sistema.
