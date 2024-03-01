@@ -10,22 +10,7 @@
 | [CU08](Caso3) | Consultar Tabla de Posiciones| Media|
 
 
-CU_1 
 
-
-Flujo 
---------------------
-| Actor | Sistema|
-| ------------- | ------------- | 
-| 1. Hacer clic en registrar equipo|  |
-| | 2. Registrar datos del equipo nombre uniforme, técnico, dirección y estadio en el que jugará. |
-| 3. Hacer clic en registrar equipo|  |
-
-Excepciones
--------------------
-| Paso | Solución|
-| ------------- | ------------- | 
-| 1. Al registrar el equipo |  |
 
 
 
