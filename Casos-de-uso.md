@@ -1,6 +1,6 @@
 | Código  | Nombre corto | Prioridad|
 | ------------- | ------------- | ------------- |
-|[ CU01] (cuo1-Crear-campeonato)| Crear campeonatos| Alta |
+| [CU01](Caso1)  | Crear campeonatos | Alta |
 | CU02  | Registrar Equipo | Media |
 | CU03  | Registrar Resultado de Partido | Baja |
 | CU04  | Gestionar Estadios | Baja |
@@ -9,7 +9,7 @@
 | CU07| Consultar Resultados de Partidos |Baja|
 | CU08 | Consultar Tabla de Posiciones| Media|
 
-
+|[ CU01] (cuo1-Crear-campeonato)|
 CU_1 
 -----------------
 | Campo | Información|
