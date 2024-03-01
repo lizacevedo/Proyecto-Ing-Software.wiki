@@ -6,7 +6,7 @@
 | Datos de salida |Na |
 | Actor| Usuario |
 | Datos de entrada| Nombre, uniforme, técnico, dirección y estadio  |
-| Datos de salida Actor| NA  |
+| Datos de salida | NA  |
 | Requerimiento base| NA  |
 | Precondiciones| NA  |
 | Mockup| NA  |
