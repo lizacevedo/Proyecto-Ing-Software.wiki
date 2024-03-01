@@ -7,7 +7,7 @@
 | Actor| Usuario |
 | Datos de entrada| Nombre, uniforme, técnico, dirección y estadio  |
 | Datos de salida | NA  |
-| Requerimiento base| Formulario de registro  |
+| Requerimiento base| RQ-1  |
 | Precondiciones| NA  |
 | Mockup| NA  |
 
