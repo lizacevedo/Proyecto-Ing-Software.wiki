@@ -17,7 +17,7 @@ Flujo
 | ------------- | ------------- | 
 | 1. Hacer clic en registrar equipo|  |
 | 2. Registrar datos del equipo nombre uniforme, técnico, dirección y estadio en el que jugará.|  |
-| | 3. Hacer en ver registro |
+| | 3. Hacer clic en ver registro |
 
 Excepciones
 -------------------
