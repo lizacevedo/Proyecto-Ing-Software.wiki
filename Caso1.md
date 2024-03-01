@@ -10,3 +10,17 @@
 | Requerimiento base| NA  |
 | Precondiciones| NA  |
 | Mockup| NA  |
+
+Flujo 
+--------------------
+| Actor | Sistema|
+| ------------- | ------------- | 
+| 1. Hacer clic en registrar equipo|  |
+| 2. Registrar datos del equipo nombre uniforme, técnico, dirección y estadio en el que jugará.|  |
+| | 3. Hacer en ver registro |
+
+Excepciones
+-------------------
+| Paso | Solución|
+| ------------- | ------------- | 
+|  |  |
