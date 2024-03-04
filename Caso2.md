@@ -2,7 +2,7 @@
 | ------------- | ------------- | 
 | Nombre| Registrar Equipo |
 | Autor| Lizeth Acevedo||
-| Descripción| El administrador registra un nuevo equipo para participar en el campeonato, ingresando los datos del equipo como nombre, uniforme, técnico, dirección y estadio en el que jugará. |
+| Descripción| El administrador registra un nuevo equipo para participar en el campeonato, ingresando los datos del equipo como nombre, uniforme, técnico y estadio en el que jugará. |
 | Datos de salida |Na |
 | Actor| Usuario |
 | Datos de entrada| Nombre del equipo<br> - Detalles del equipo: uniforme, técnico y estadio.  |
