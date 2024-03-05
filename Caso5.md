@@ -2,7 +2,7 @@
 | ------------- | ------------- | 
 | Nombre| Sortear Fechas de Partidos |
 | Autor| David Chaparro ||
-| Descripción| Este caso de uso permite sortear las fechas de los partidos. |
+| Descripción| El sistema realiza el sorteo de las fechas de partidos para el campeonato. |
 | Actor| Usuario |
 | Datos de entrada| Lista de equipos participantes en el campeonato.|
 | Datos de salida | NA |
