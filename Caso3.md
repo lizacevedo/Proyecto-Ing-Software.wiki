@@ -1,31 +1,30 @@
 | Campo               | Información                                       |
 | ------------------- | ------------------------------------------------- |
-| **Nombre**          | Registrar Resultado de Partido                    |
+| **Nombre**          | Gestionar Estadios                                |
 | **Autor**           | Lizeth Acevedo                                    |
-| **Descripción**     | Este caso de uso permite a un usuario registrar el resultado de un partido, incluyendo el marcador, goles, y otros detalles relevantes.|
+| **Descripción**     | Este caso de uso permite a un usuario gestionar los estadios disponibles para el campeonato, incluyendo la creación, modificación y eliminación de registros de estadios.|
 | **Actor**           | Usuario                                           |
-| **Datos de entrada**| - Equipos participantes<br> - Marcador final<br> - Detalles del partido (jugadores destacados, incidentes, etc.) |
-| **Datos de salida** | Confirmación del registro del resultado del partido. |
+| **Datos de entrada**| - Nombre del estadio<br> - Capacidad del estadio<br> - Ubicación del estadio<br> - Otras características relevantes |
+| **Datos de salida** | Confirmación de la gestión exitosa del estadio.   |
 | **Requerimiento base**| RQ-XYZ                                            |
-| **Precondiciones**  | - El usuario ha iniciado sesión en el sistema.<br> - El partido ha sido previamente registrado en el sistema. |
+| **Precondiciones**  | - El usuario ha iniciado sesión en el sistema.     |
 | **Mockup**          | [Adjuntar mockup si aplica]                        |
 
 **Flujo Principal**
 --------------------
 | **Actor**           | **Sistema**                                       |
 | ------------------- | ------------------------------------------------- |
-| 1. El usuario selecciona la opción "Registrar Resultado de Partido".|  |
-| 2. Ingresa los equipos participantes y el marcador final del partido.|  |
-| 3. Detalla información adicional sobre el partido (jugadores destacados, incidentes, etc.).|  |
-| 4. Confirma y registra el resultado del partido.             |  |
-| 5. El sistema valida la información y muestra un mensaje de confirmación. |  |
+| 1. El usuario selecciona la opción "Gestionar Estadios".|  |
+| 2. Visualiza la lista actual de estadios registrados.   |  |
+| 3. Puede realizar una de las siguientes acciones:<br> - **Crear un nuevo estadio:** Ingresa los detalles del nuevo estadio y confirma su creación.<br> - **Modificar un estadio existente:** Selecciona un estadio, realiza las modificaciones necesarias y confirma.<br> - **Eliminar un estadio:** Selecciona un estadio y confirma la eliminación.|
+| 4. El sistema valida la información y muestra un mensaje de confirmación. |  |
 
 **Excepciones**
 -------------------
 | **Paso**            | **Solución**                                      |
 | ------------------- | ------------------------------------------------- |
-| 2a. Se ingresan datos incorrectos o incompletos.        | El sistema muestra un mensaje de error indicando los campos incorrectos o faltantes.|
-| 4a. Si hay un error durante el registro.                | El sistema muestra un mensaje de error y sugiere intentar nuevamente o contactar al soporte técnico.|
-
-
+| 2a. Si no hay estadios registrados.                     | El sistema muestra un mensaje indicando que no hay estadios registrados y sugiere la creación de uno nuevo.|
+| 3a. Si se intenta crear un estadio con datos incompletos. | El sistema muestra un mensaje de error indicando los campos incorrectos o faltantes.|
+| 3b. Si se intenta modificar o eliminar un estadio inexistente. | El sistema muestra un mensaje de error indicando que el estadio seleccionado no existe o no se puede modificar/eliminar.|
+| 3c. Si hay un error durante la operación (creación, modificación o eliminación).| El sistema muestra un mensaje de error y sugiere intentar nuevamente o contactar al soporte técnico.|
 
