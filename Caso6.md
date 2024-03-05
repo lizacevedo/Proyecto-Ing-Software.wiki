@@ -1,29 +1,28 @@
 | Campo | Información|
 | ------------- | ------------- | 
-| Nombre| Sortear Fechas de Partidos |
+| Nombre| Consultar Programación Partidos |
 | Autor| David Chaparro ||
-| Descripción| Este caso de uso permite sortear las fechas de los partidos. |
+| Descripción| El usuario consulta la programación de partidos para el campeonato. |
 | Actor| Usuario |
-| Datos de entrada| Lista de equipos participantes en el campeonato.|
-| Datos de salida | NA |
-| Requerimiento base| El sistema debe tener acceso a la lista de equipos participantes en el campeonato.|
-| Precondiciones| El administrador ha iniciado sesión en el sistema y tiene los permisos adecuados para realizar el sorteo.|
+| Datos de entrada| NA|
+| Datos de salida |Lista de partidos con la siguiente información: Fecha del partido, Hora del partido, Equipo local, Equipo visitante, Estadio|
+| Requerimiento base| El sistema debe tener acceso a la programación de partidos del campeonato.|
+| Precondiciones| El usuario ha iniciado sesión en el sistema.|
 | Mockup| NA  |
 
 Flujo 
 --------------------
 | Actor | Sistema|
 | ------------- | ------------- | 
-| 1. El administrador hace clic en "Sorteo Fechas Partidos".  |  |
-| | 2. El sistema genera aleatoriamente las fechas de partidos para cada equipo.|  |
-| | 3. El sistema muestra una lista con las fechas de partidos para cada equipo.|  |
-|  4. El administrador puede confirmar el sorteo o realizar un nuevo sorteo.   |  |
-|  5. Si el administrador confirma el sorteo, el sistema guarda las fechas de partidos para cada equipo. | |
-|    |  6. Se muestra un mensaje de confirmación al usuario.   |
+| 1. El usuario hace clic en "Consultar Programación Partidos".  |  |
+| | 2. El sistema muestra una lista con la programación de partidos para el campeonato.|  |
+|  3. El usuario puede filtrar la lista por equipo, fecha o estadio. |  |
+|  | 4. El sistema actualiza la lista de partidos según los filtros seleccionados.    |  |
+|  5. El usuario puede hacer clic en un partido para ver más detalles, como la ubicación del estadio o las estadísticas de los equipos. | |
+|    |  6. El sistema muestra la información detallada del partido.   |
 
 Excepciones
 -------------------
 | Paso | Solución|
 | ------------- | ------------- | 
-| 2a. Si no hay equipos participantes en el campeonato. | El sistema muestra un mensaje de error y no se realiza el sorteo.|
-| 3a. Si hay un error durante el sorteo de las fechas de partidos. | El sistema muestra un mensaje de error y sugiere intentar nuevamente. |
+| 2a. Si no hay partidos programados para el campeonato. | El sistema muestra un mensaje de información al usuario.|
