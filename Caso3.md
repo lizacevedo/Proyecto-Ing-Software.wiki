@@ -2,13 +2,13 @@
 | ------------------- | ------------------------------------------------- |
 | **Nombre**          | Registrar Resultado de Partido                    |
 | **Autor**           | Lizeth Acevedo                                    |
-| **Descripción**     | Este caso de uso permite a un usuario registrar el resultado de un partido, incluyendo el marcador y goles anotados por jugador.|
+| **Descripción**     | El administrador ingresa los detalles del resultado de un partido jugado, incluyendo el marcador final, los goles marcados, los goleadores, si hubo autogoles y los minutos en que se marcaron los goles.|
 | **Actor**           | Usuario                                           |
-| **Datos de entrada**| - Equipos participantes<br> - Marcador final<br> - Detalles del partido (jugadores destacados y goles anotados por jugador.) |
+| **Datos de entrada**| - Equipos participantes<br> - Marcador final<br> - Detalles del partido ( Los goles marcados, los goleadores, si hubo autogoles y los minutos en que se marcaron los goles.) |
 | **Datos de salida** | Confirmación del registro del resultado del partido. |
-| **Requerimiento base**| RQ-XYZ                                            |
+| **Requerimiento base**| NA                                          |
 | **Precondiciones**  | - El usuario ha iniciado sesión en el sistema.<br> - El partido ha sido previamente registrado en el sistema. |
-| **Mockup**          | [Adjuntar mockup si aplica]                        |
+| **Mockup**          | NA                      |
 
 **Flujo Principal**
 --------------------
@@ -16,7 +16,7 @@
 | ------------------- | ------------------------------------------------- |
 | 1. El usuario selecciona la opción "Registrar Resultado de Partido".|  |
 | 2. Ingresa los equipos participantes y el marcador final del partido.|  |
-| 3. Detalla información adicional sobre el partido (jugadores destacados y goles anotados por jugador).|  |
+| 3. Detalla información adicional sobre el partido (el marcador final, los goles marcados, los goleadores, si hubo autogoles y los minutos en que se marcaron los goles.).|  |
 | 4. Confirma y registra el resultado del partido.             |  |
 | |  5. El sistema valida la información y muestra un mensaje de confirmación. |
 
