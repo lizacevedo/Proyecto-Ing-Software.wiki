@@ -2,7 +2,7 @@
 | ------------- | ------------- | 
 | Nombre| Sortear Fechas de Partidos |
 | Autor| David Chaparro ||
-| Descripción| El sistema realiza el sorteo de las fechas de partidos para el campeonato. |
+| Descripción| El sistema realiza el sorteo de las fechas de partidos para el campeonato, donde mínimo deben haberse registrado 6 equipos. |
 | Actor| Usuario |
 | Datos de entrada| Lista de equipos participantes en el campeonato.|
 | Datos de salida | NA |
