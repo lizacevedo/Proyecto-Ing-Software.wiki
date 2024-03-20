@@ -10,3 +10,15 @@
 
 
 ***
+
+## Diseño
+
+* [Diagrama de casos de uso](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+
+* [Diagrama de clases](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+
+* [Diagrama de secuencias](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+
+* [Diagrama de entidades relación](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+
+***
