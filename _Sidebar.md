@@ -4,6 +4,8 @@
 
 * [Modelo conceptual](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Modelo-Conceptual)
 
+## Analisis
+
 * [Requerimientos](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Requerimientos)
 
 * [Casos de uso](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/Casos-de-uso)
