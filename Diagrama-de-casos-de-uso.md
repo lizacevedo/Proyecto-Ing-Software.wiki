@@ -1,1 +1,1 @@
-![image](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/159497232/4264519c-ad31-47a5-8030-cadcc93d53c4)
+![image](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/159497232/8e4b431c-223b-4d63-a0c3-7b946a343cf3)
