@@ -8,3 +8,4 @@
 | REQ-06  | Visualización de Información: Cualquier usuario debe poder ver la programación de partidos. Cualquier usuario debe poder ver los resultados de los partidos jugados. Cualquier usuario debe poder consultar la tabla de posiciones actualizada después de cada fecha.| Cliente |
 | REQ-07  | Cálculo y Actualización de la Tabla de Posiciones: La tabla de posiciones debe calcular y mostrar la cantidad de goles a favor (GF), goles en contra (GC), diferencia de goles (GD), partidos jugados (PJ), partidos ganados (PG),partidos empatados (PE), partidos perdidos (PP) y puntos. La tabla de posiciones debe estar ordenada por puntos, goles a favor y partidos ganados.| Cliente |
 
+[Proyecto_G1.pdf](https://github.com/lizacevedo/Proyecto-Ing-Software/files/14715413/Proyecto_G1.pdf)
