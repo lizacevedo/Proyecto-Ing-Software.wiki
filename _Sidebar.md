@@ -21,8 +21,8 @@
 
 * [Diagrama de clases](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-clases)
 
-* [Diagrama de secuencias](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+* [Diagrama de secuencias](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-secuencias)
 
-* [Diagrama de entidades relación](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+* [Diagrama de entidades relación](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-modelo-entidad-relación)
 
 ***
