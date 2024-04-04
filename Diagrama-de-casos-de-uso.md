@@ -1,3 +1,2 @@
-**VERSIÓN 1**
-<BR>
-![modelo uml v1](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/160191463/23867ca7-61a2-4e7c-bbe8-73dea909dcc8)
+
+![image](https://github.com/lizacevedo/Proyecto-Ing-Software/assets/159497232/a39ad237-aca4-4472-bb68-d9d85b0d45ae)
