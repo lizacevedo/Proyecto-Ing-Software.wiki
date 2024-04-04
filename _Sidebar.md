@@ -19,7 +19,7 @@
 
 * [Diagrama de casos de uso](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
 
-* [Diagrama de clases](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
+* [Diagrama de clases](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-clases)
 
 * [Diagrama de secuencias](https://github.com/lizacevedo/Proyecto-Ing-Software/wiki/diagrama-de-casos-de-uso)
 
